@@ -1,7 +1,7 @@
 # Edmonton-RealEstate-Dashboard
 
 ## Project Overview
-This project addresses the challenge of structural inconsistencies in real estate datasets that often undermine predictive accuracy. Using 25 years of Edmonton housing data (515k+ records), I developed an end-to-end pipeline to reconcile fragmented property histories and forecast market trends.
+This project addresses the challenge of structural inconsistencies in real estate datasets that often undermine predictive accuracy. Using 25 years of Edmonton housing data (515k+ records), developed an end-to-end pipeline to reconcile fragmented property histories and forecast market trends.
 
 The core of this work focuses on **Data Integrity** resolving administrative shifts like "LINC identifier drift" and neighborhood renaming to build a reliable foundation for machine learning.
 
